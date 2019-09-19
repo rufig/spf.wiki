@@ -22,9 +22,19 @@ By starting from scratch we can change the source code formatting conventions. E
   * Change all file name into lower case.
 
 
-## Possible back-incompatible improvements
+## Possible back-incompatible changes or improvements
 
+* Standard notion of `REQUIRE` and `REQUIRED`
 * By default, exit on error in command line (better for scripting); can be change by a command line option.
+
+## Possible options for back-compatibility
+
+* Rename old `REQUIRE` and `REQUIRED` into `REQUIRE-WORD` and `REQUIRED-WORD`
+* Command line option (and also ini-file, and any source file) "spf4 mode" (todo: particular list of the tweaks)
+
+## Back-compatible changes or improvements
+
+* `[UNDEFINED]` in core
 
 
 ## Road map
