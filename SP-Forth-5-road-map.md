@@ -1,0 +1,32 @@
+## Background 
+
+Why the next major version is required.
+
+1. SP-Forth/4 cannot be full compatible with the current Forth-2012 standard, since it uses some words in different notion (e.g. `REQUIRE`, see a [comment](https://github.com/rufig/spf/issues/4#issuecomment-458974900)).
+
+2. Avoid delivery not supported code.
+
+## Possible changes for spf5 repository
+
+1. Default source files encoding should be UTF-8.
+2. Exclude non compatible or non actual files and directories. E.g. `devel` will be not compatible.
+3. Eliminate mixed case in filenames.
+
+Should we keep all the versions history and rewrite it, or start the repository from the scratch?
+
+By starting from scratch we can change the source code formatting conventions. E.g. to use lower case.
+
+#### Rewrite history options
+  * Exclude <b>devel</b> and some other directories
+  * Change files encode into UTF-8.
+  * Change all file name into lower case.
+
+
+## Possible back-incompatible improvements
+
+* By default, exit on error in command line (better for scripting); can be change by a command line option.
+
+
+## Road map
+
+... to be continue ...
