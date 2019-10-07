@@ -26,6 +26,7 @@ By starting from scratch we can change the source code formatting conventions. E
 
 * Standard notion of `REQUIRE` and `REQUIRED`
 * By default, exit on error in command line (better for scripting); can be change by a command line option.
+* Fix `POSTPONE` for immediate words (as they can be STATE-depended).
 
 ## Possible options for back-compatibility
 
@@ -34,7 +35,8 @@ By starting from scratch we can change the source code formatting conventions. E
 
 ## Back-compatible changes or improvements
 
-* `[UNDEFINED]` in core
+* `[UNDEFINED]` and `[IF]` words in core
+* Fix `POSTPONE` and `[COMPILE]` for the standard words that are implemented as STATE-depended immediate words
 
 
 ## Road map
