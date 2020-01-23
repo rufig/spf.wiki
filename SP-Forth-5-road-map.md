@@ -4,7 +4,7 @@ Why the next major version is required.
 
 1. SP-Forth/4 cannot be full compatible with the current Forth-2012 standard, since it uses some words in different notion (e.g. `REQUIRE`, see a [comment](https://github.com/rufig/spf/issues/4#issuecomment-458974900)).
 
-2. Avoid delivery not supported code.
+2. Avoid delivery not compatible (or not supported) code.
 
 ## Possible changes for spf5 repository
 
@@ -24,7 +24,7 @@ By starting from scratch we can change the source code formatting conventions. E
 
 ## Possible back-incompatible changes or improvements
 
-* Standard notion of `REQUIRE` and `REQUIRED`
+* Standard notion of `REQUIRE` and `REQUIRED` ([by Forth-2012](https://forth-standard.org/standard/file/REQUIRED))
 * By default, exit on error in command line (better for scripting); can be change by a command line option.
 * Fix `POSTPONE` for immediate words (as they can be STATE-depended).
 
@@ -37,7 +37,7 @@ By starting from scratch we can change the source code formatting conventions. E
 
 * `[UNDEFINED]` and `[IF]` words in core
 * Fix `POSTPONE` and `[COMPILE]` for the standard words that are implemented as STATE-depended immediate words
-
+* Fix issue of `TEMP-WORDLIST` by support dynamic dictionaries (as union of code, data and header spaces).
 
 ## Road map
 
