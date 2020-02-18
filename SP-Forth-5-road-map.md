@@ -38,6 +38,7 @@ By starting from scratch we can change the source code formatting conventions. E
 * `[UNDEFINED]` and `[IF]` words in core
 * Fix `POSTPONE` and `[COMPILE]` for the standard words that are implemented as STATE-depended immediate words
 * Fix issue of `TEMP-WORDLIST` by support dynamic dictionaries (as union of code, data and header spaces).
+* Obtain the default language (ru or en) for error messages from the environment.
 
 ## Road map
 
