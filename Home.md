@@ -19,4 +19,4 @@ If you keep the files in your working directory in LF line-endings, to build on 
 ```
 jpf375c.exe UNIX-LINES src\spf.f
 ```
-It is the case if the sources are downloaded as ZIP archive from GitHub.
+It is also the case when the sources are downloaded as ZIP archive from GitHub.
