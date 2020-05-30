@@ -15,7 +15,7 @@ The files `spf4orig` (to build on Linux, i386), `jpf375c.exe` (to build on Windo
 
 ### Building from the sources
 
-If you keep the files in your working directory in LF line-endings to build on Windows set `UNIX-LINES` in the host file system:
+If you keep the files in your working directory in LF line-endings, to build on Windows set `UNIX-LINES` in the host file system:
 ```
 jpf375c.exe UNIX-LINES src\spf.f
 ```
