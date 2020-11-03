@@ -15,8 +15,12 @@ The files `spf4orig` (to build on Linux, i386), `jpf375c.exe` (to build on Windo
 
 ### Building from the sources
 
-If you keep the files in your working directory in LF line-endings, to build on Windows set `UNIX-LINES` in the host Forth system:
+If you keep the files in your working directory in LF line-endings, to build on Windows the `UNIX-LINES` mode should be set in the host Forth system:
 ```
 jpf375c.exe UNIX-LINES src\spf.f
 ```
 It is also the case when the sources are downloaded as ZIP archive from GitHub.
+
+Now the UNIX-LINES mode is [set automatically](https://github.com/rufig/spf/commit/912933a6)
+in building scripts in the certain cases.
+
