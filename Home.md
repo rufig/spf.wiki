@@ -13,6 +13,9 @@ The original binaries (or binaries of any later version) are required to build t
 
 The files `spf4orig` (to build on Linux, i386), `jpf375c.exe` (to build on Windows) can be taken at [spf4-cvs-archive release](https://github.com/rufig/spf4-cvs-archive/releases/tag/v1.0).
 
+The required binary file is automatically loaded when `make` is used for building
+(see also [Makefile](https://github.com/rufig/spf/blob/master/src/Makefile)).
+
 ### Building from the sources
 
 If you keep the files in your working directory in LF line-endings, to build on Windows the `UNIX-LINES` mode should be set in the host Forth system:
