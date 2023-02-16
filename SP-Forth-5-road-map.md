@@ -1,12 +1,12 @@
 ## Background 
 
-Why the next major version is required.
+Why the next **major** version is required.
 
 1. SP-Forth/4 cannot be full compatible with the current Forth-2012 standard, since it uses some words in the different notion (e.g. `REQUIRE`, see a [comment](https://github.com/rufig/spf/issues/4#issuecomment-458974900)).
 
 2. Avoid delivery not compatible (or not supported) code.
 
-## Possible changes for spf5 repository
+## Possible changes for new spf5 repository
 
 1. Default source files encoding should be UTF-8.
 2. Exclude non compatible or non actual files and directories. E.g. `devel` will be not compatible.
@@ -22,26 +22,35 @@ By starting from scratch we can change the source code formatting conventions. E
   * Change all file names into the lower case.
 
 
-## Possible back-incompatible changes or improvements
+## Possible backward-incompatible changes or improvements
 
 * Standard notion of `REQUIRE` and `REQUIRED` ([by Forth-2012](https://forth-standard.org/standard/file/REQUIRED))
 * By default, exit on error in command line (better for scripting); can be change by a command line option.
 * Fix `POSTPONE` for immediate words (as they can be STATE-dependent).
+* Remove `[COMPILE]` (see also a [testcase](https://forth-standard.org/standard/core/BracketCOMPILE#contribution-195)).
+* Remove `NOTFOUND` (in favour of Recognizer API).
 
-## Possible options for back-compatibility
+## Possible options for backward-compatibility
 
 * Rename old `REQUIRE` and `REQUIRED` into `REQUIRE-WORD` and `REQUIRED-WORD`
 * Command line option (and also ini-file, and any source file) "spf4 mode" (todo: particular list of the tweaks)
+* An external module to support `NOTFOUND`.
 
-## Features and improvements (back-compatible)
+## Features and improvements (backward-compatible)
 
-* Quotations (the `[:` and `;]` words) in the core
-* `[UNDEFINED]` and `[IF]` words in the core
-* Fix `POSTPONE` and `[COMPILE]` for the standard words that are implemented as STATE-dependent immediate words
-* Fix issue of `TEMP-WORDLIST` by support dynamic dictionaries (as union of code, data and header spaces).
-* Some kind of case-insensitivity (as an option to turn on/off) in the core
+* Quotations (the `[:` and `;]` words) in the core.
+* The words `[UNDEFINED]` and `[IF]` in the core.
+* Fix issue of `TEMP-WORDLIST` by support dynamic dictionaries/partitions (as a separate unions of code, data and header spaces).
+* Some kind of case-insensitivity (as an option to turn on/off) in the core.
 * Obtain the default language (ru or en) for error messages from the environment.
+* Remove `NON-OPT-WL`, use a list of _xt_ (currently `'` (Tick) behaves incorrectly for a word from this wordlist that is redefined).
+* Introduce Recognizer API.
+* Introduce an API to add actions to reset the system state on an error.
+* Locals: use Recognizer API (since `:` (Colon) should not change the order), properly reset an internal state on an error.
 
+## Possible architectural changes
+
+* Change TC to support multiple target word lists.
 
 ## Road map
 
