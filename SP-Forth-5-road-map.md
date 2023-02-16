@@ -29,6 +29,7 @@ By starting from scratch we can change the source code formatting conventions. E
 * Fix `POSTPONE` for immediate words (as they can be STATE-dependent).
 * Remove `[COMPILE]` (see also a [testcase](https://forth-standard.org/standard/core/BracketCOMPILE#contribution-195)).
 * Remove `NOTFOUND` (in favour of Recognizer API).
+* Turn on the tail-call optimization (elimination) by default.
 
 ## Possible options for backward-compatibility
 
@@ -44,13 +45,17 @@ By starting from scratch we can change the source code formatting conventions. E
 * Some kind of case-insensitivity (as an option to turn on/off) in the core.
 * Obtain the default language (ru or en) for error messages from the environment.
 * Remove `NON-OPT-WL`, use a list of _xt_ (currently `'` (Tick) behaves incorrectly for a word from this wordlist that is redefined).
+* Optimizer: introduce an API to define a special compiler for a word.
+* Optimizer: do inlining for the r-stack operations.
 * Introduce Recognizer API.
 * Introduce an API to add actions to reset the system state on an error.
 * Locals: use Recognizer API (since `:` (Colon) should not change the order), properly reset an internal state on an error.
 
 ## Possible architectural changes
 
+* Introduce clear API for Macroopt.
 * Change TC to support multiple target word lists.
+* Support any standard Forth system as a host for building.
 
 ## Road map
 
