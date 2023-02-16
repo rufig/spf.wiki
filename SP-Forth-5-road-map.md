@@ -27,7 +27,7 @@ By starting from scratch we can change the source code formatting conventions. E
 * Standard notion of `REQUIRE` and `REQUIRED` ([by Forth-2012](https://forth-standard.org/standard/file/REQUIRED))
 * By default, exit on error in command line (better for scripting); can be change by a command line option.
 * Fix `POSTPONE` for immediate words (as they can be STATE-dependent).
-* Remove `[COMPILE]` (see also a [testcase](https://forth-standard.org/standard/core/BracketCOMPILE#contribution-195)).
+* Remove `[COMPILE]` (see also a corresponding [issue](https://github.com/rufig/spf/issues/13#issue-864028426) and [testcase](https://forth-standard.org/standard/core/BracketCOMPILE#contribution-195)).
 * Remove `NOTFOUND` (in favour of Recognizer API).
 * Turn on the tail-call optimization (elimination) by default.
 
