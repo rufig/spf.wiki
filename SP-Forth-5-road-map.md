@@ -2,14 +2,14 @@
 
 Why the next **major** version is required.
 
-1. SP-Forth/4 cannot be full compatible with the current Forth-2012 standard, since it uses some words in the different notion (e.g. `REQUIRE`, see a [comment](https://github.com/rufig/spf/issues/4#issuecomment-458974900)).
+1. SP-Forth/4 cannot be fully compatible with the Forth-2012 standard, due to conflict with some standard word names (it uses some names for other words, e.g. `REQUIRE`, see a [comment](https://github.com/rufig/spf/issues/4#issuecomment-458974900)).
 
-2. Avoid delivery not compatible (or not supported) code.
+2. Avoid delivering incompatible (or unsupported) code.
 
 ## Possible changes for new spf5 repository
 
 1. Default source files encoding should be UTF-8.
-2. Exclude non compatible or non actual files and directories. E.g. `devel` will be not compatible.
+2. Exclude incompatible or irrelevant files and directories. E.g. `devel` will be not compatible.
 3. Eliminate mixed case in filenames.
 
 Should we keep all the versions history and rewrite it, or start the repository from the scratch?
