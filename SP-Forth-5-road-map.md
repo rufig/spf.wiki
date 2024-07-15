@@ -53,6 +53,9 @@ By starting from scratch we can change the source code formatting conventions. E
 
 ## Possible architectural changes
 
+* For better performance
+  * Separate code space from data space.
+  * Avoid the return address manipulation.
 * Introduce clear API for Macroopt.
 * Change TC to support multiple target word lists.
 * Support any standard Forth system as a host for building.
